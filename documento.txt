@@ -1,0 +1,32 @@
+📝 Mi Proyecto: Analizador de Opiniones Zoro
+1. Qué es este proyecto?
+Es un programa que entra solito a Mercado Libre, lee lo que la gente dice de un producto (si es bueno o malo) y me crea un reporte con gráficas automáticas. Sirve para saber si un producto vale la pena comprarlo o no, basándose en la experiencia de mucha gente.
+
+2. Cómo lo hice?
+Dividí el trabajo en 3 partes para que todo estuviera organizado:
+
+El Robot (Scraper): Es el que abre el navegador, busca el link que yo le doy y empieza a leer las opiniones. Le enseñé a bajar la página (hacer scroll) para que no lea solo las primeras 5, sino que capture 50 o 60 opiniones para que el análisis sea real.
+
+El Cerebro (IA): Creé una lógica que lee cada comentario. Si encuentra palabras como "excelente" o "me encantó", lo marca como Positivo. Si lee "se rompió" o "no sirve", lo marca como Negativo.
+
+La Pantalla (Dashboard): Hice una ventana moderna donde pegas el link y, al final, te muestra un gráfico circular (una dona) con los porcentajes y un contador que te dice cuántas personas opinaron.
+
+3. Herramientas que usé (Tecnología)
+Python: El lenguaje principal.
+
+Selenium: Lo usé para controlar el navegador (como si fuera un humano haciendo clics).
+
+CustomTkinter: Para que la ventana del programa se vea bonita y moderna (con modo oscuro).
+
+Matplotlib: Para dibujar las gráficas (el círculo de colores).
+
+Pandas: Para guardar y ordenar toda la información en una tabla.
+
+4. Qué problemas resolví?
+"El robot no leía todo": Al principio solo leía 5 opiniones. Lo arreglé haciendo que el robot bajara la página varias veces para cargar más datos.
+
+"Los gráficos estaban vacíos": Tuve que ajustar el "cerebro" para que siempre entendiera el mensaje, incluso si la persona escribía cortito, para que la gráfica siempre tuviera color.
+
+"Errores de organización": Aprendí a separar el código en varios archivos para que, si algo fallaba, fuera fácil encontrar el error y arreglarlo.
+
+"Usé TextBlob porque es ligero, rápido y no necesita una supercomputadora para funcionar. Además, lo combiné con mis propias reglas de palabras clave para asegurar que los resultados en el gráfico circular sean exactos para el mercado latinoamericano."
